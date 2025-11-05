@@ -77,7 +77,9 @@ app = FastAPI()
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],  # allow all for testing, restrict in production
+    allow_origins=[
+        "https://admirable-cannoli-877f09.netlify.app",  # your Netlify frontend URL
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
