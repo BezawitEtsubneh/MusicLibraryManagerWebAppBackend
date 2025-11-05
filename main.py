@@ -13,7 +13,7 @@ from datetime import datetime, timedelta, timezone
 import os, shutil, hashlib
 
 # ---------- CONFIG ----------
-SECRET_KEY = "your_very_secure_secret_key_here"
+SECRET_KEY = "your"
 ALGORITHM = "HS256"
 ACCESS_TOKEN_EXPIRE_MINUTES = 60 * 24 * 7  # 1 week
 UPLOAD_DIR = "static"
