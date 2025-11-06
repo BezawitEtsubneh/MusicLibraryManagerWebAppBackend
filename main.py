@@ -78,7 +78,7 @@ app = FastAPI()
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "https://magnificent-hotteok-773766.netlify.app",  # your Netlify frontend URL
+        "https://gleaming-bubblegum-3eaa42.netlify.app",  # your Netlify frontend URL
     ],
     allow_credentials=True,
     allow_methods=["*"],
