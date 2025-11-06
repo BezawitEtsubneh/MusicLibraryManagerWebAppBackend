@@ -147,10 +147,9 @@ async def get_current_active_user(current_user: UserInDB = Depends(get_current_u
     return current_user
 
 # ---------- ROOT ----------
-@app.get("/")
-def root():
+@app.api_route("/", methods=["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS", "HEAD"])
+async def root():
     return {"message": "Backend is running!"}
-
 # ---------- AUTH ENDPOINTS ----------
 @app.post("/signup", response_model=UserSchema)
 def signup(username: str = Form(...), email: str = Form(...), password: str = Form(...),
