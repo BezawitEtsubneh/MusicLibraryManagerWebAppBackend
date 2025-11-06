@@ -13,7 +13,7 @@ from datetime import datetime, timedelta, timezone
 import os, shutil, hashlib
 
 # ---------- CONFIG ----------
-SECRET_KEY = "your"
+SECRET_KEY = "yourm"
 ALGORITHM = "HS256"
 ACCESS_TOKEN_EXPIRE_MINUTES = 60 * 24 * 7  # 1 week
 UPLOAD_DIR = "static"
@@ -78,7 +78,7 @@ app = FastAPI()
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "https://fantastic-gumption-e1b777.netlify.app",  # your Netlify frontend URL
+        "https://jade-croissant-3e9e95.netlify.app",  # your Netlify frontend URL
     ],
     allow_credentials=True,
     allow_methods=["*"],
